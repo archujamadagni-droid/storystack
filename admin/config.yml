@@ -1,0 +1,82 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "assets/uploads"
+public_folder: "/assets/uploads"
+
+site_url: https://your-site.netlify.app
+display_url: https://your-site.netlify.app
+
+collections:
+  - name: "categories"
+    label: "Categories"
+    files:
+      - name: "categories"
+        label: "Categories"
+        file: "content/categories.json"
+        fields:
+          - label: "Categories"
+            name: "categories"
+            widget: "list"
+            summary: "{{fields.name}}"
+            fields:
+              - { label: "ID (slug)", name: "id", widget: "string" }
+              - { label: "Name", name: "name", widget: "string" }
+              - { label: "Emoji", name: "emoji", widget: "string" }
+              - { label: "Order", name: "order", widget: "number" }
+
+  - name: "frameworks"
+    label: "Frameworks"
+    files:
+      - name: "frameworks"
+        label: "Frameworks"
+        file: "content/frameworks.json"
+        fields:
+          - label: "Frameworks"
+            name: "frameworks"
+            widget: "list"
+            summary: "{{fields.name}} ({{fields.category}})"
+            fields:
+              - { label: "Slug (unique, url-safe)", name: "slug", widget: "string" }
+              - { label: "Name", name: "name", widget: "string" }
+              - { label: "Category ID", name: "category", widget: "string", hint: "Must match a Category ID" }
+              - { label: "Emoji", name: "emoji", widget: "string", required: false }
+              - { label: "Order in category", name: "order", widget: "number", required: false, default: 1 }
+              - { label: "Tagline", name: "tagline", widget: "string", required: false }
+              - { label: "Subtitle", name: "subtitle", widget: "string", required: false }
+              - { label: "Author", name: "author", widget: "string", required: false }
+              - { label: "Year", name: "year", widget: "string", required: false }
+              - { label: "Domain", name: "domain", widget: "string", required: false }
+              - { label: "Quote", name: "quote", widget: "text", required: false }
+              - { label: "Complexity", name: "complexity", widget: "string", required: false }
+              - { label: "Best For", name: "bestFor", widget: "string", required: false }
+              - { label: "Stages", name: "stages", widget: "string", required: false }
+              - { label: "Hero Image", name: "heroImage", widget: "image", required: false, media_library: { config: { multiple: false } } }
+              - { label: "Core Idea — Paragraph 1", name: "corePara1", widget: "text", required: false }
+              - { label: "Core Idea — Paragraph 2", name: "corePara2", widget: "text", required: false }
+              - label: "How-To Steps"
+                name: "howToSteps"
+                widget: "list"
+                required: false
+                summary: "{{fields.title}}"
+                fields:
+                  - { label: "Step Title", name: "title", widget: "string" }
+                  - { label: "Step Description", name: "desc", widget: "text" }
+                  - { label: "Step Image", name: "image", widget: "image", required: false }
+              - label: "Quick Reference"
+                name: "quickRef"
+                widget: "list"
+                required: false
+                summary: "{{fields.label}}"
+                fields:
+                  - { label: "Label", name: "label", widget: "string" }
+                  - { label: "Value", name: "value", widget: "string" }
+              - label: "Diagrams & Graphics"
+                name: "gallery"
+                widget: "list"
+                required: false
+                summary: "{{fields.caption}}"
+                fields:
+                  - { label: "Image", name: "image", widget: "image" }
+                  - { label: "Caption", name: "caption", widget: "string", required: false }

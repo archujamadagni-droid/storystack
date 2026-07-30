@@ -1,0 +1,64 @@
+{
+  "categories": [
+    {
+      "id": "design",
+      "name": "Design",
+      "emoji": "🎨",
+      "order": 1
+    },
+    {
+      "id": "marketing",
+      "name": "Marketing",
+      "emoji": "📣",
+      "order": 2
+    },
+    {
+      "id": "copywriting",
+      "name": "Copywriting",
+      "emoji": "✍️",
+      "order": 3
+    },
+    {
+      "id": "business",
+      "name": "Business",
+      "emoji": "💼",
+      "order": 4
+    },
+    {
+      "id": "literary",
+      "name": "Literary",
+      "emoji": "📖",
+      "order": 5
+    },
+    {
+      "id": "rhetoric",
+      "name": "Rhetoric",
+      "emoji": "⚖️",
+      "order": 6
+    },
+    {
+      "id": "personal-development",
+      "name": "Personal Development",
+      "emoji": "🌱",
+      "order": 7
+    },
+    {
+      "id": "screenwriting",
+      "name": "Screenwriting",
+      "emoji": "🎬",
+      "order": 8
+    },
+    {
+      "id": "journalism",
+      "name": "Journalism",
+      "emoji": "📰",
+      "order": 9
+    },
+    {
+      "id": "therapy",
+      "name": "Therapy",
+      "emoji": "🩹",
+      "order": 10
+    }
+  ]
+}
