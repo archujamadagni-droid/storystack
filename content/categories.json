@@ -3,61 +3,61 @@
     {
       "id": "design",
       "name": "Design",
-      "emoji": "🎨",
+      "emoji": "palette",
       "order": 1
     },
     {
       "id": "marketing",
       "name": "Marketing",
-      "emoji": "📣",
+      "emoji": "campaign",
       "order": 2
     },
     {
       "id": "copywriting",
       "name": "Copywriting",
-      "emoji": "✍️",
+      "emoji": "edit",
       "order": 3
     },
     {
       "id": "business",
       "name": "Business",
-      "emoji": "💼",
+      "emoji": "work",
       "order": 4
     },
     {
       "id": "literary",
       "name": "Literary",
-      "emoji": "📖",
+      "emoji": "menu_book",
       "order": 5
     },
     {
       "id": "rhetoric",
       "name": "Rhetoric",
-      "emoji": "⚖️",
+      "emoji": "balance",
       "order": 6
     },
     {
       "id": "personal-development",
       "name": "Personal Development",
-      "emoji": "🌱",
+      "emoji": "spa",
       "order": 7
     },
     {
       "id": "screenwriting",
       "name": "Screenwriting",
-      "emoji": "🎬",
+      "emoji": "movie",
       "order": 8
     },
     {
       "id": "journalism",
       "name": "Journalism",
-      "emoji": "📰",
+      "emoji": "newspaper",
       "order": 9
     },
     {
       "id": "therapy",
       "name": "Therapy",
-      "emoji": "🩹",
+      "emoji": "healing",
       "order": 10
     }
   ]
